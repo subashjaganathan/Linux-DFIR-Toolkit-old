@@ -1,0 +1,10 @@
+# DFIR output
+/var/tmp/dfir_collection/
+*.log
+*.json
+*.sha256
+*.tar.gz
+
+# OS noise
+.DS_Store
+Thumbs.db
