@@ -1,5 +1,9 @@
 # Linux DFIR Toolkit
 
+> **This is the first version, kept for history.** Development moved to
+> **[linux-dfir-toolkit](https://github.com/subashjaganathan/linux-dfir-toolkit)**, which has more collectors, tests and
+> fixes. Use that one for real work.
+
 An enterprise-grade, forensic-safe Linux Digital Forensics and Incident
 Response (DFIR) toolkit designed for live response and post-incident
 investigations.
